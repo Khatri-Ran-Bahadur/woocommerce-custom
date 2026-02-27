@@ -1,0 +1,17 @@
+{
+    "name": "rnkhatri/woocommerce-custom",
+    "description": "WooCommerce Premium Pages Custom Plugin",
+    "type": "project",
+    "license": "GPL",
+    "authors": [
+        {
+            "name": "Ran Bahadur kc",
+            "email": "ranbdrkc201@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {},
+    "autoload":{
+        "psr-4":{"Inc\\":"./inc"}
+    }
+}
